@@ -1,5 +1,5 @@
-# Projeto Controle da posse de Chaves
-#O projeto é um running example das disciplina de Análise e Projeto de Sistemas.
+#  Projeto Controle da posse de Chaves
+O projeto é um running example das disciplina de Análise e Projeto de Sistemas.
 #Equipe
 |Nome|Responsabilidade|E-mail|GitHub|
 |----|------|----------------|------|------|
